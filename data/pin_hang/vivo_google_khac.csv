@@ -1,0 +1,115 @@
+brand,name,capacity_mah,source_type,source_url,note
+Google,Pixel 3a,3000,official,https://support.google.com/pixelphone/answer/16043605,single value listed
+Google,Pixel 3a XL,3700,official,https://support.google.com/pixelphone/answer/16043605,single value listed
+Google,Pixel 4,2800,official,https://support.google.com/pixelphone/answer/16043605,single value listed
+Google,Pixel 4 XL,3700,official,https://support.google.com/pixelphone/answer/16043605,single value listed
+Google,Pixel 4a,3140,official,https://support.google.com/pixelphone/answer/16043605,single value listed
+Google,Pixel 4a (5G),3885,official,https://support.google.com/pixelphone/answer/16043605,typical; min 3800
+Google,Pixel 5,4080,official,https://support.google.com/pixelphone/answer/16043605,typical; min 4000
+Google,Pixel 5a 5G,4680,official,https://support.google.com/pixelphone/answer/16043605,typical; min 4620
+Google,Pixel 6,4614,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4524
+Google,Pixel 6 Pro,5003,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4905
+Google,Pixel 6a,4410,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4306
+Google,Pixel 7,4355,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4270
+Google,Pixel 7 Pro,5000,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4926
+Google,Pixel 7a,4385,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4300
+Google,Pixel Fold,4821,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4727
+Google,Pixel 8,4575,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4485
+Google,Pixel 8 Pro,5050,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4950
+Google,Pixel 8a,4492,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4404
+Google,Pixel 9,4700,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4558
+Google,Pixel 9 Pro,4700,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4558
+Google,Pixel 9 Pro XL,5060,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4942
+Google,Pixel 9 Pro Fold,4650,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4560
+Google,Pixel 9a,5100,official,https://support.google.com/pixelphone/answer/7158570,typical; min 5000
+Google,Pixel 10,4970,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4835
+Google,Pixel 10 Pro,4870,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4707
+Google,Pixel 10 Pro XL,5200,official,https://support.google.com/pixelphone/answer/7158570,typical; min 5079
+Google,Pixel 10 Pro Fold,5015,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4919
+Google,Pixel 10a,5100,official,https://support.google.com/pixelphone/answer/7158570,typical; min 5000
+Google,Pixel 11,4985,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4840
+Google,Pixel 11 Pro,4850,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4707
+Google,Pixel 11 Pro XL,5115,official,https://support.google.com/pixelphone/answer/7158570,typical; min 5000
+Google,Pixel 11 Pro Fold,4806,official,https://support.google.com/pixelphone/answer/7158570,typical; min 4658
+Vivo,V25,4500,official,https://www.vivo.com/vn/products/param/v25,typical; min 4390
+Vivo,V25e,4500,official,https://www.vivo.com/vn/products/param/v25e,typical; min 4390
+Vivo,V27,4600,official,https://vivo.com/en/products/param/v27,typical; min 4500
+Vivo,V27 Pro,4600,official,https://www.vivo.com/en/products/param/v27-pro,typical; min 4500
+Vivo,V27e,4600,official,https://www.vivo.com/vn/products/param/v27e,typical; min 4500
+Vivo,V29,4600,official,https://www.vivo.com/vn/products/param/v29,typical; min 4505
+Vivo,V29e 5G,4800,official,https://www.vivo.com/vn/products/param/v29e,typical; min 4700
+Vivo,V30,5000,official,https://www.vivo.com/vn/products/param/v30,typical
+Vivo,V30 Pro,5000,official,https://www.vivo.com/en/products/param/v30-pro,typical
+Vivo,V30e,5500,official,https://www.vivo.com/vn/products/param/v30e,typical
+Vivo,V40,5500,official,https://www.vivo.com/vn/products/param/v40,typical
+Vivo,V40 Pro,5500,official,https://www.vivo.com/in/products/param/v40-pro,typical
+Vivo,V40e,5500,official,https://www.vivo.com/in/products/param/v40e,typical
+Vivo,V40 Lite,5000,official,https://www.vivo.com/vn/products/param/v40-lite,4G model; typical
+Vivo,V50,6000,official,https://www.vivo.com/en/products/param/v50,typical
+Vivo,vivo V50e,5600,official,https://www.vivo.com/in/products/param/v50e,typical; rated 5490
+Vivo,vivo V50 Lite,6500,official,https://www.vivo.com/vn/products/param/v50-lite,4G model; typical
+vivo,V60,6500,official,https://www.vivo.com/in/products/param/v60,typical
+vivo,V60e,6500,official,https://www.vivo.com/in/products/param/v60e,typical; rated 6330
+Vivo,V2025,4000,official,https://www.vivo.com/vn/products/param/v20,vivo V20 (model code V2025); typical
+Vivo,V2024,4000,official,https://www.vivo.com/vn/products/param/v20,vivo V20 (model code V2024); typical
+Vivo,X50,4200,official,https://www.vivo.com/en/products/param/x50,typical
+Vivo,X80,4500,official,https://www.vivo.com/en/products/param/x80,typical; rated 4380
+Vivo,X90,4810,official,https://www.vivo.com/en/products/param/x90,dual-cell 2405mAh@7.78V = 4810 equiv; rated 4690
+Vivo,X90 Pro,4870,official,https://www.vivo.com/en/products/param/x90-pro,dual-cell 2435mAh@7.78V = 4870 equiv; rated 4700
+Vivo,X100,5000,official,https://www.vivo.com/en/products/param/x100,dual-cell 2500mAh@7.82V = 5000 equiv; rated 4880
+Vivo,X100 Pro,5400,official,https://www.vivo.com/en/products/param/x100pro,dual-cell 2700mAh@7.78V = 5400 equiv; rated 5260
+Vivo,vivo X200,5800,official,https://www.vivo.com/hk/en/products/param/x200,typical; rated 5695; Austria version 5220
+Vivo,X200 Pro,6000,official,https://www.vivo.com/en/products/param/x200-pro,typical; rated 5865; Austria/Hungary version differs
+vivo,X200 FE,6500,official,https://www.vivo.com/en/products/param/x200-fe,typical; rated 6340; Austria/Hungary 5300
+vivo,X300,6040,official,https://www.vivo.com/en/products/param/x300,typical; rated 5925; Austria/Hungary 5360
+vivo,X300 Pro,6510,official,https://www.vivo.com/en/products/param/x300-pro,typical; rated 6375; Europe version 5440
+Vivo,X Fold3 Pro,5700,official,https://www.vivo.com/en/products/param/x-fold3-pro,dual battery equiv; rated 5500
+vivo,X Fold5,6000,official,https://www.vivo.com/en/products/param/x-fold5,dual battery equiv; rated 5815
+Vivo,Y02s,5000,official,https://www.vivo.com/vn/products/param/y02s,typical
+Vivo,Y03,5000,official,https://www.vivo.com/vn/products/param/y03,typical
+Vivo,Y03t,5000,official,https://www.vivo.com/vn/products/param/y03t,typical; rated 4880
+Vivo,vivo Y04,5500,official,https://www.vivo.com/vn/products/param/y04,4G; typical; rated 5380
+Vivo,Y16,5000,official,https://www.vivo.com/vn/products/param/y16,typical
+Vivo,Y17s,5000,official,https://www.vivo.com/vn/products/param/y17s,typical
+Vivo,Y18,5000,official,https://www.vivo.com/vn/products/param/y18,typical
+Vivo,Y18s,5000,official,https://www.vivo.com/vn/products/param/y18,Y18/Y18s spec page; typical
+Vivo,vivo Y19s,5500,official,https://www.vivo.com/vn/products/param/y19s,typical; rated 5380
+Vivo,Y22s,5000,official,https://www.vivo.com/vn/products/param/y22s,typical
+Vivo,Y28,6000,official,https://www.vivo.com/vn/products/param/y28,4G model; typical
+Vivo,vivo Y29,6500,official,https://www.vivo.com/vn/products/param/y29-4g,Y29 4G (V2434); typical; rated 6360
+Vivo,Y36,5000,official,https://www.vivo.com/vn/products/param/y36,4G model; typical
+Vivo,vivo 1906,5000,gsmarena,https://www.gsmarena.com/vivo_y11_(2019)-9925.php,"vivo Y11 (2019), model code 1906"
+Vivo,vivo 1904,5000,gsmarena,https://www.gsmarena.com/vivo_y12-9729.php,"vivo Y12, model code 1904"
+Vivo,V2029,5000,official,https://www.vivo.com/vn/products/param/y20,vivo Y20 (model code V2029); typical
+Vivo,V2026,5000,official,https://www.vivo.com/vn/products/param/y12s,vivo Y12s (model code V2026); typical
+Vivo,V2111,5000,official,https://www.vivo.com/vn/products/param/y21,vivo Y21 2021 (model code V2111); typical
+Vivo,V2110,5000,official,https://www.vivo.com/vn/products/param/y21s,vivo Y21s (model code V2110); typical
+Vivo,V2109,5000,official,https://www.vivo.com/vn/products/param/y33s,vivo Y33s (model code V2109); typical
+Honor,HONOR X8b,4500,other,https://www.notebookcheck.net/Honor-X8b.818557.0.html,
+Honor,HONOR X9b 5G,5800,other,https://www.notebookcheck.net/Honor-X9b.777121.0.html,
+Honor,Honor X9b 5G,5800,other,https://www.notebookcheck.net/Honor-X9b.777121.0.html,
+Honor,HONOR X6a,5200,other,https://www.notebookcheck.net/Honor-X6a.748713.0.html,
+Honor,HONOR 90,5000,other,https://www.notebookcheck.net/Honor-90-5G.737220.0.html,
+Motorola,moto g24,5000,other,https://www.notebookcheck.net/Motorola-Moto-G24.823058.0.html,not g24 power
+Motorola,moto g34 5G,5000,other,https://www.notebookcheck.net/Motorola-Moto-G34.817079.0.html,
+Motorola,moto g84 5G,5000,other,https://www.notebookcheck.net/Motorola-Moto-G84.755382.0.html,
+Motorola,motorola edge 40,4400,other,https://www.notebookcheck.net/Motorola-Edge-40.721235.0.html,
+Motorola,motorola edge 40 neo,5000,other,https://www.notebookcheck.net/Motorola-Edge-40-Neo.754364.0.html,
+Motorola,motorola edge 50 pro,4500,other,https://www.notebookcheck.net/Motorola-Edge-50-Pro-smartphone-review-See-the-world-in-Pantone-colors.835011.0.html,
+Nokia,Nokia G22,5050,other,https://www.notebookcheck.net/Nokia-G22.711126.0.html,
+Nokia,Nokia G42 5G,5000,other,https://www.notebookcheck.net/Nokia-G42.750739.0.html,
+Infinix,Infinix HOT 40i,5000,official,https://wap.infinixmobility.com/hot-40i,
+Infinix,Infinix HOT 40,5000,official,https://wap.infinixmobility.com/hot-40,
+Infinix,Infinix HOT 40 Pro,5000,official,https://wap.infinixmobility.com/hot-40-pro,
+Infinix,Infinix NOTE 30,5000,other,https://www.notebookcheck.net/Infinix-Note-30-4G.738839.0.html,4G model
+Infinix,Infinix NOTE 40 Pro 5G,5000,other,https://www.notebookcheck.net/Infinix-Note-40-Pro-5G.824780.0.html,
+Tecno,TECNO SPARK 20,5000,other,https://en.wikipedia.org/wiki/Tecno_Spark_20,
+Tecno,TECNO SPARK 20 Pro,5000,other,https://en.wikipedia.org/wiki/Tecno_Spark_20,
+Tecno,TECNO Mobile SPARK 20 Pro,5000,other,https://en.wikipedia.org/wiki/Tecno_Spark_20,same phone as SPARK 20 Pro
+Tecno,TECNO SPARK 20 Pro+,5000,other,https://en.wikipedia.org/wiki/Tecno_Spark_20,
+Tecno,TECNO SPARK 20 Pro 5G,5000,other,https://en.wikipedia.org/wiki/Tecno_Spark_20,
+Tecno,TECNO CAMON 20,5000,other,https://en.wikipedia.org/wiki/Tecno_Camon_20,
+Tecno,CAMON 20 Pro,5000,other,https://en.wikipedia.org/wiki/Tecno_Camon_20,
+Tecno,TECNO CAMON 20 PRO,5000,other,https://en.wikipedia.org/wiki/Tecno_Camon_20,
+Tecno,CAMON 20 Pro 5G,5000,other,https://en.wikipedia.org/wiki/Tecno_Camon_20,
+Tecno,TECNO CAMON 20 Premier 5G,5000,other,https://en.wikipedia.org/wiki/Tecno_Camon_20,

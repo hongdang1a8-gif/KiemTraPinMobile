@@ -1,0 +1,66 @@
+# Phat hanh ban moi: day tag dang vX.Y.Z  ->  build KiemTraPin.exe tren Windows va tao GitHub Release.
+#   git tag v1.1.0
+#   git push origin v1.1.0
+# App da cai se tu thay ban moi (OTA) qua releases/latest.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ghi phien ban theo tag
+        shell: pwsh
+        run: |
+          $v = "${{ github.ref_name }}".TrimStart("v")
+          $src = Get-Content version.py -Raw
+          $src = $src -replace '__version__ = "[^"]*"', "__version__ = `"$v`""
+          [IO.File]::WriteAllText("$PWD\version.py", $src)
+          Select-String -Path version.py -Pattern "__version__"
+
+      - name: Cai thu vien
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller pillow
+
+      - name: Tai Android Platform-Tools (adb) chinh thuc cua Google
+        shell: pwsh
+        run: |
+          Invoke-WebRequest "https://dl.google.com/android/repository/platform-tools-latest-windows.zip" -OutFile pt.zip
+          Expand-Archive pt.zip -DestinationPath . -Force
+          .\platform-tools\adb.exe version
+
+      - name: Build KiemTraPin.exe
+        run: python build_exe.py
+
+      - name: Chuan bi file phat hanh + SHA256
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force release | Out-Null
+          Copy-Item KiemTraPin.exe, data\battery_db.json release\
+          Get-ChildItem release -File | ForEach-Object {
+            "{0}  {1}" -f (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower(), $_.Name
+          } | Set-Content release\SHA256SUMS.txt -Encoding ascii
+          Get-Content release\SHA256SUMS.txt
+
+      - name: Tao GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Kiểm Tra Pin ${{ github.ref_name }}
+          body_path: RELEASE_NOTES.md
+          files: |
+            release/KiemTraPin.exe
+            release/battery_db.json
+            release/SHA256SUMS.txt

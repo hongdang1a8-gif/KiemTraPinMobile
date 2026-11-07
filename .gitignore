@@ -1,0 +1,17 @@
+# Moi truong / build
+.venv/
+build/
+__pycache__/
+*.pyc
+release/
+platform-tools/
+KiemTraPin.exe
+*.new.exe
+
+# Bao cao co thong tin ca nhan (ten may, so dien thoai, serial) - KHONG dua len repo
+reports/
+
+# File trung gian / ca nhan
+data/names_*.txt
+dung_luong_thiet_ke.json
+data/*.tmp
