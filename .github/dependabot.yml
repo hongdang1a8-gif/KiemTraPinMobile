@@ -1,0 +1,44 @@
+# .github/dependabot.yml — kiemtrapinmobile
+# Dependabot version updates, tailored to this repo's stack: Python (pip), GitHub Actions.
+# Security updates are controlled in Settings → Advanced Security.
+# Minor/patch updates are grouped into one PR per ecosystem; majors come one per PR.
+# Commit messages follow Conventional Commits: chore(deps): ...
+
+version: 2
+
+updates:
+  # ---------- pip: requirements.txt ----------
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Asia/Ho_Chi_Minh"
+    open-pull-requests-limit: 3
+    cooldown:
+      default-days: 3
+      semver-major-days: 14
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+    groups:
+      pip-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # ---------- GitHub Actions in .github/workflows ----------
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+      time: "06:00"
+      timezone: "Asia/Ho_Chi_Minh"
+    open-pull-requests-limit: 2
+    commit-message:
+      prefix: "chore(ci)"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
